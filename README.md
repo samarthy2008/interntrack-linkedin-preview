@@ -2,7 +2,7 @@
 
 Public **preview-only** page for the private InternTrack student project.
 
-- **LinkedIn / GitHub Pages URL:** https://s-ryan-lz3y.github.io/interntrack-linkedin-preview/
+- **LinkedIn / GitHub Pages URL:** https://samarthy2008.io/interntrack-linkedin-preview/
 - **Actual app:** https://interntrack-6k9.pages.dev/
 - **Source of full app:** private repository `s-ryan-lz3y/interntrack` (not included here).
 
